@@ -48,6 +48,8 @@ Requirements: Node 20 or newer and the Expo Go app on the phone.
 npm install
 npm run start:tunnel   # scan the QR code with Expo Go (tunnel needed from WSL2)
 npm run typecheck
+npm test              # unit tests (Node 22.18+ test runner, TypeScript type stripping)
+npm run bench         # PLY parse times on the bundled models and test-maps/
 ```
 
 ## Preparing maps
@@ -79,7 +81,8 @@ src/
   hooks/        device orientation (gyro), orbit gestures, settings context
   storage/      map metadata (AsyncStorage) and files (document directory), settings
   utils/        PLY header + geometry, colours, import, samples, formatting
-scripts/        data preparation (downsampling, alignment, before/after)
+scripts/        data preparation (downsampling, alignment, before/after), parse benchmark
+tests/          unit tests: PLY header + geometry, orbit maths, colour modes, formatting
 ```
 
 ## Stack

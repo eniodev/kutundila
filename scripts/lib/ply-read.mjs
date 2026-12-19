@@ -1,3 +1,7 @@
+/**
+ * PLY Twin Viewer: Dispositivos Móveis 2026/2027, Universidade Lusófona do Porto
+ * Author: Énio Carlos Paulo, student no. a22601037
+ */
 // Minimal PLY vertex reader shared by the data-preparation scripts.
 // Supports ascii and binary_little_endian with any scalar vertex properties; other elements
 // (faces, PCL "camera") after the vertex element are ignored.

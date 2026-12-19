@@ -1,3 +1,7 @@
+/**
+ * PLY Twin Viewer: Dispositivos Móveis 2026/2027, Universidade Lusófona do Porto
+ * Author: Énio Carlos Paulo, student no. a22601037
+ */
 import { invalidate } from '@react-three/fiber/native';
 import { useEffect, useMemo, type Ref } from 'react';
 import { DoubleSide, Plane, Vector3, type BufferGeometry, type Object3D } from 'three';

@@ -1,3 +1,7 @@
+/**
+ * PLY Twin Viewer: Dispositivos Móveis 2026/2027, Universidade Lusófona do Porto
+ * Author: Énio Carlos Paulo, student no. a22601037
+ */
 export type Vec3 = { x: number; y: number; z: number };
 
 export type PlyFormat = 'ascii' | 'binary';

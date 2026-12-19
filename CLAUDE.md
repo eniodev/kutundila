@@ -80,7 +80,9 @@ reuse the first layer's center (`buildPlyGeometry(..., center)`) so they stay al
 Scripts (shared reader in scripts/lib/ply-read.mjs): `prepare-maps.mjs` (voxel downsampling,
 `--no-color`), `align-mesh.mjs` (levels tilted mesh scans), `prepare-compare.mjs` (twin-mapping
 run → rgb + evaluation class in the world frame, map→world offset −10.5, −6.75; trajectory JSON),
-`generate-samples.mjs` (synthetic files to test-maps/generated). `test-maps/` is gitignored.
+`generate-samples.mjs` (synthetic files to test-maps/generated), `benchmark-parse.mjs` (`npm run bench`).
+`test-maps/` is gitignored. Unit tests: `tests/*.test.mjs`, `npm test` (node:test importing the .ts
+sources directly via type stripping; keep tested modules free of Expo/RN imports).
 
 ## Viewer features
 Views panel (top/front/side/3D presets, auto-rotate), Tools panel (measure by tap + raycast,

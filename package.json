@@ -34,6 +34,8 @@
     "start": "NODE_USE_SYSTEM_CA=1 expo start",
     "start:tunnel": "NODE_USE_SYSTEM_CA=1 expo start --tunnel ngrok",
     "typecheck": "tsc --noEmit",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test 'tests/*.test.mjs'",
+    "bench": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/benchmark-parse.mjs",
     "gen:samples": "node scripts/generate-samples.mjs",
     "android": "NODE_USE_SYSTEM_CA=1 expo start --android",
     "ios": "NODE_USE_SYSTEM_CA=1 expo start --ios"

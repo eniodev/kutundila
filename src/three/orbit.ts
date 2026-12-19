@@ -1,3 +1,7 @@
+/**
+ * PLY Twin Viewer: Dispositivos Móveis 2026/2027, Universidade Lusófona do Porto
+ * Author: Énio Carlos Paulo, student no. a22601037
+ */
 import { Vector3 } from 'three';
 
 /** Mutable orbit state shared between input (gestures/gyro) and the render loop. Radians/meters. */

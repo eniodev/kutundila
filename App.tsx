@@ -1,3 +1,7 @@
+/**
+ * PLY Twin Viewer: Dispositivos Móveis 2026/2027, Universidade Lusófona do Porto
+ * Author: Énio Carlos Paulo, student no. a22601037
+ */
 import { LogBox } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';

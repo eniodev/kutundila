@@ -1,3 +1,7 @@
+/**
+ * PLY Twin Viewer: Dispositivos Móveis 2026/2027, Universidade Lusófona do Porto
+ * Author: Énio Carlos Paulo, student no. a22601037
+ */
 // Generates synthetic PLY test files in test-maps/generated/ (not bundled; handy for import tests).
 //   node scripts/generate-samples.mjs
 //

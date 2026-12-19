@@ -1,3 +1,7 @@
+/**
+ * PLY Twin Viewer: Dispositivos Móveis 2026/2027, Universidade Lusófona do Porto
+ * Author: Énio Carlos Paulo, student no. a22601037
+ */
 // Levels a tilted indoor mesh scan (e.g. BundleFusion, stored in the first camera's frame) and
 // writes its vertices as an axis-aligned, Z-up point cloud PLY (xyz + rgb) for prepare-maps.mjs.
 //

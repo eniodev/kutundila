@@ -1,3 +1,7 @@
+/**
+ * PLY Twin Viewer: Dispositivos Móveis 2026/2027, Universidade Lusófona do Porto
+ * Author: Énio Carlos Paulo, student no. a22601037
+ */
 // Voxel-grid downsampling for PLY point clouds, producing app-friendly files
 // (binary little-endian, float x/y/z + uchar r/g/b).
 //
